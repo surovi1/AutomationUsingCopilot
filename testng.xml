@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ExampleSuite" parallel="tests" thread-count="2">
+    <test name="ui-tests">
+        <classes>
+            <class name="com.example.tests.LoginTest" />
+        </classes>
+    </test>
+    <test name="api-tests">
+        <classes>
+            <class name="com.example.api.ApiTest" />
+        </classes>
+    </test>
+</suite>
